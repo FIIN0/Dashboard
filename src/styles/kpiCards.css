@@ -1,0 +1,397 @@
+.page-header {
+  margin-bottom: 28px;
+}
+.page-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #0f2c3e;
+  margin-bottom: 4px;
+}
+.page-header p {
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.kpi-grid-modelo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.kpi-card-modelo {
+  background: #0a2540;
+  border-radius: 20px;
+  padding: 20px 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  color: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+  min-height: 140px;
+  justify-content: space-between;
+}
+.kpi-card-modelo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.kpi-card-modelo.highlight {
+  border-left: 4px solid #10b981;
+}
+.kpi-card-modelo.achieved {
+  outline: 2px solid #10b981;
+  outline-offset: 0;
+}
+
+.kpi-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.kpi-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #a0c2d9;
+}
+.kpi-icon {
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a0c2d9;
+}
+.kpi-icon.destructive { background: rgba(239,68,68,0.2); color: #ef4444; }
+.kpi-icon.success { background: rgba(16,185,129,0.2); color: #10b981; }
+.kpi-icon.purple { background: rgba(168,85,247,0.2); color: #a855f7; }
+.kpi-icon.amber { background: rgba(245,158,11,0.2); color: #f59e0b; }
+.kpi-icon.blue { background: rgba(59,130,246,0.2); color: #3b82f6; }
+.kpi-icon.muted { background: rgba(156,163,175,0.2); color: #9ca3af; }
+
+.kpi-value-modelo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 8px 0 8px;
+  word-break: break-word;
+  white-space: normal;
+  line-height: 1.2;
+}
+.kpi-value-modelo.negative {
+  color: #ef4444;
+}
+.kpi-value-modelo.success {
+  color: #10b981;
+}
+
+.kpi-footer {
+  font-size: 0.7rem;
+  color: #cbd5e1;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.kpi-trend {
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+.kpi-trend.positive {
+  color: #10b981;
+}
+.kpi-trend.negative {
+  color: #ef4444;
+}
+
+.progress-bar {
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  height: 6px;
+  margin: 12px 0 8px;
+  overflow: hidden;
+}
+.progress-fill {
+  background: #10b981;
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.3s;
+}
+
+@media (max-width: 768px) {
+  .kpi-grid-modelo {
+    gap: 16px;
+  }
+  .kpi-value-modelo {
+    font-size: 1.3rem;
+  }
+  .kpi-card-modelo {
+    min-height: 120px;
+    padding: 14px 16px;
+  }
+}
+/* ========== ESTILOS PARA FATURAMENTO ========== */
+.card-grafico {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  margin: 28px 0 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+.card-grafico-titulo {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f2c3e;
+  margin-bottom: 6px;
+}
+.card-grafico-sub {
+  font-size: 0.8rem;
+  color: #5b6e8c;
+  margin-bottom: 20px;
+}
+.card-filtros {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.filtros-titulo {
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #0f2c3e;
+}
+.filtros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  align-items: end;
+}
+.filtro-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.filtro-grupo-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+.filtro-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #5b6e8c;
+}
+.filtro-select {
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  font-size: 0.85rem;
+  font-family: inherit;
+}
+.btn-limpar, .btn-exportar {
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+.btn-exportar {
+  background: #0a2540;
+  color: white;
+}
+.btn-limpar:hover {
+  background: #e2e8f0;
+}
+.btn-exportar:hover {
+  background: #0f2c3e;
+}
+.card-tabela {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+.tabela-wrap {
+  overflow-x: auto;
+}
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.tabela th {
+  text-align: left;
+  padding: 12px 8px;
+  background: #f8fafc;
+  font-weight: 600;
+  color: #1e293b;
+  border-bottom: 1px solid #e2e8f0;
+}
+.tabela td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #f1f5f9;
+}
+.td-mono {
+  font-family: monospace;
+  font-weight: 500;
+}
+.td-cliente {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+.td-valor {
+  text-align: right;
+  font-family: monospace;
+}
+.positive {
+  color: #10b981;
+}
+.warning {
+  color: #f59e0b;
+}
+.badge-uf {
+  background: #e2e8f0;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.paginacao {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.paginacao-info {
+  font-size: 0.8rem;
+  color: #5b6e8c;
+}
+.paginacao-btns {
+  display: flex;
+  gap: 6px;
+}
+.paginacao-btns button {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.paginacao-btns button.ativo {
+  background: #0a2540;
+  color: white;
+  border-color: #0a2540;
+}
+.paginacao-btns button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.loading-page {
+  padding: 60px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #5b6e8c;
+}
+/* ========== ESTILOS PARA ABAS (VENDAS) ========== */
+.abas {
+  display: flex;
+  gap: 8px;
+  margin: 28px 0 20px;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 8px;
+}
+.aba-btn {
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #5b6e8c;
+}
+.aba-btn:hover {
+  background: #f1f5f9;
+  color: #0f2c3e;
+}
+.aba-btn.ativa {
+  background: #0a2540;
+  color: white;
+}
+
+/* Badge de ranking */
+.rank-badge {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  text-align: center;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: white;
+  margin-right: 8px;
+}
+/* badges e complementos */
+.badge-pct {
+  background: #e2e8f0;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+.badge-pct.warning { background: #fef3c7; color: #92400e; }
+.loading-page {
+  padding: 60px;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #5b6e8c;
+}
+/* Abas e botões */
+.abas { display: flex; gap: 8px; margin: 28px 0 20px; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; }
+.aba-btn { background: none; border: none; padding: 8px 16px; border-radius: 999px; font-size: 0.85rem; font-weight: 500; cursor: pointer; color: #5b6e8c; }
+.aba-btn:hover { background: #f1f5f9; color: #0f2c3e; }
+.aba-btn.ativa { background: #0a2540; color: white; }
+.tributos-detalhe { background: #f8fafc; border-radius: 20px; padding: 20px; line-height: 1.6; }
+.tributos-detalhe p { margin: 8px 0; }
+/* Botões para trocar tipo de gráfico */
+.btn-tipo-grafico {
+  background: #f1f5f9;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.btn-tipo-grafico.ativo {
+  background: #0a2540;
+  color: white;
+}
+.filtro-ano {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 12px 16px;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  width: fit-content;
+}
